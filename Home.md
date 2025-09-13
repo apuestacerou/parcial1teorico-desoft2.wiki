@@ -1,1 +1,1 @@
-REVISAR LAS PAGINAS
+Bienvenido a parcial teórico , para ver las respuestas revisar las paginas
