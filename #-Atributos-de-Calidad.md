@@ -10,5 +10,5 @@ Los requisitos no funcionales se traducen en atributos de calidad según la norm
 | RNF4 (Usabilidad)      | Usabilidad                       |
 | RNF5 (Integración)     | Interoperabilidad / Mantenibilidad |
 
-> 🔍 **Atributo implícito clave**:  
+>  **Atributo implícito clave**:  
 > - **Disponibilidad**: Por el requerimiento de operación continua durante picos de carga y horarios críticos.
